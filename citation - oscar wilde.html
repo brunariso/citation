@@ -16,15 +16,16 @@
 		
 		body{font-family: "Outfit", sans-serif; sans-serif;
 			font-size: large;
-			line-height: 50%;
-			margin: 5rem;
 			padding: 1rem;
+            display: flex; 
+            justify-content:center;
+            flex-direction: column;
         }
 
     /* Other Elements */
 	
 		img{width: 500px; 
-			margin: 1rem;
+			margin: auto;
             align-items: center;
         }
 
@@ -38,9 +39,10 @@
 				color: orangered;
         }
 
-		.citation {border: 2px solid orangered; 
-                    display: flex; 
+		.citation {border: 3px solid orangered;
+                    display: inline-flex; 
                     justify-content: center;
+                    flex-direction: column; 
         }
 
 		.buttons {display: flex; 
@@ -48,7 +50,7 @@
                     gap: 10px;
         }
 
-		p {max-width: 80ch;}
+		p {min-width: 50ch;}
 
 
 </style>
@@ -62,8 +64,8 @@
 
 		<div class="citation">
 
-             <p>"Fashion is a form of <b>ugliness</b> so intolerable that we have to <b>alter</b> it every six months."</p>
-             <h5>- Oscar Wilde.</h5>
+            <p>"Fashion is a form of <b>ugliness</b> so intolerable that we have to <b>alter</b> it every six months."</p>
+            <p><h5>- Oscar Wilde.</h5></p>
 
 		</div>
 
